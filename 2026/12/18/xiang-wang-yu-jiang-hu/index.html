@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>相忘于江湖 · Hanbaobo&#39;s Blog</title>
+<meta name="description" content="一款看起来不聪明其实很呆的人类">
+<meta name="keywords" content="阿巴阿巴,随笔,情感">
+<meta name="author" content="Hanbaobo">
+<meta name="theme-color" content="#f7efe7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#241b17" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:title" content="相忘于江湖 · Hanbaobo&#39;s Blog">
+<meta property="og:description" content="一款看起来不聪明其实很呆的人类">
+<meta property="og:site_name" content="Hanbaobo&#39;s Blog">
+
+<link rel="canonical" href="https://blog.hanbaobo.cn/2026/12/18/xiang-wang-yu-jiang-hu/">
+<link rel="icon" href="/img/favicon-burger.ico">
+<link rel="apple-touch-icon" href="/img/favicon-burger.ico">
+<link rel="alternate" type="application/atom+xml" title="Hanbaobo&#39;s Blog" href="/atom.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Mono:wght@400..900&amp;family=Noto+Serif+SC:wght@400..900&amp;display=swap">
+<script>
+  /* 主题色先行，避免刷新时白闪 */
+  (function () {
+    try {
+      var q = /[?&]theme=(dark|light)/.exec(location.search);
+      if (q) localStorage.setItem('pblog-theme', q[1]);
+      var saved = localStorage.getItem('pblog-theme');
+      var dark = saved ? saved === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+      if (dark) document.documentElement.classList.add('dark');
+    } catch (e) {}
+  })();
+</script>
+<link rel="stylesheet" href="/css/base.css?v=20261119-fonts">
+<link rel="stylesheet" href="/css/components.css?v=20261119-fonts">
+<link rel="stylesheet" href="/css/effects.css?v=20261119-fonts">
+<script>
+  window.__PBLOG__ = {
+    root: '/',
+    search: true,
+    effects: {"quality":"high","sakura":true,"fireflies":true,"grass":true,"danmaku":true,"click":true,"splash":true},
+    danmaku: ["在干嘛呢？","今天也要加油鸭！","写代码中...","BUG 修复进度 99%","摸鱼中~","下一顿吃什么？"],
+    buildDate: '2026-05-24',
+    lastUpdate: '2026-12-18'
+  };
+</script>
+
+<meta name="generator" content="Hexo 6.3.0"><link rel="stylesheet" href="/css/pet.css?v=mwnhjmx4"></head>
+<body class="page-post">
+  <div class="site-gradient-layer" aria-hidden="true"></div>
+<div class="site-ambient-glow" aria-hidden="true"></div>
+
+<div class="effect-layer" id="effect-layer" aria-hidden="true">
+  <div class="effect-danmaku" id="effect-danmaku"></div>
+  <div class="effect-sakura" id="effect-sakura"></div>
+  <div class="effect-fireflies" id="effect-fireflies"></div>
+  <div class="effect-grass" id="effect-grass"></div>
+</div>
+
+<canvas class="click-particles" id="click-particles" aria-hidden="true"></canvas>
+
+
+<div class="splash" id="splash" aria-hidden="true">
+  <div class="splash__inner">
+    <div class="splash__mark">✨</div>
+    <div class="splash__title">Hanbaobo&#39;s Blog</div>
+    <div class="splash__bar"><i></i></div>
+  </div>
+</div>
+
+
+  
+<header class="navbar" id="navbar">
+  <div class="navbar__inner">
+    <a class="brand" href="/" aria-label="Hanbaobo&#39;s Blog">
+      <span class="brand__text">Hanbaobo<em>&#39;s</em> Blog</span>
+    </a>
+
+    <nav class="nav-links" aria-label="主导航">
+      
+        <a href="/" class="">首页</a>
+      
+        <a href="/categories/" class="">分类</a>
+      
+        <a href="/music/" class="">音乐</a>
+      
+        <a href="/about/" class="">关于</a>
+      
+        <a href="/support/" class="">支持</a>
+      
+    </nav>
+
+    <div class="nav-actions">
+      
+      <button class="icon-btn" type="button" id="search-open" aria-label="搜索">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16.5 16.5 21 21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      
+      <button class="icon-btn theme-toggle" type="button" id="theme-toggle" aria-label="切换深浅色">
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="currentColor"/><path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.4 5.4l1.6 1.6M17 17l1.6 1.6M18.6 5.4 17 7M7 17l-1.6 1.6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.6A8.6 8.6 0 0 1 9.4 3.5 8.9 8.9 0 1 0 20.5 14.6Z" fill="currentColor"/></svg>
+      </button>
+      <button class="icon-btn nav-burger" type="button" id="nav-burger" aria-label="菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <div class="nav-mobile" id="nav-mobile" hidden>
+    
+      <a href="/" class="">首页</a>
+    
+      <a href="/categories/" class="">分类</a>
+    
+      <a href="/music/" class="">音乐</a>
+    
+      <a href="/about/" class="">关于</a>
+    
+      <a href="/support/" class="">支持</a>
+    
+  </div>
+</header>
+
+
+<div class="search-overlay" id="search-overlay" hidden>
+  <div class="search-panel panel panel--strong" role="dialog" aria-modal="true" aria-label="站内搜索">
+    <div class="search-panel__head">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16.5 16.5 21 21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="搜索文章标题、摘要、标签...">
+      <button class="search-close" type="button" id="search-close" aria-label="关闭">ESC</button>
+    </div>
+    <div class="search-results" id="search-results">
+      <p class="search-hint">输入关键词开始搜索，支持标题 / 摘要 / 标签</p>
+    </div>
+  </div>
+</div>
+
+
+
+  
+
+  <div class="page-main">
+    
+<div class="reading-progress" id="reading-progress"></div>
+
+<div class="article-shell">
+  <article class="article panel panel--strong">
+    <header class="article__head">
+      
+      <div class="article__tags">
+        <a href="/tags/%E9%98%BF%E5%B7%B4%E9%98%BF%E5%B7%B4/" rel="tag">阿巴阿巴</a><a href="/tags/%E9%9A%8F%E7%AC%94/" rel="tag">随笔</a><a href="/tags/%E6%83%85%E6%84%9F/" rel="tag">情感</a>
+      </div>
+      
+
+      <h1 class="article__title">相忘于江湖</h1>
+
+      <div class="article__meta">
+        <time datetime="2026-12-18">2026.12.18</time>
+        
+        <i aria-hidden="true"></i>
+        <span>约 3 分钟读完</span>
+        
+          <i aria-hidden="true"></i>
+          <span>阿巴阿巴</span>
+        
+      </div>
+    </header>
+
+    <div class="article-content" id="article-content">
+      <p>我们的实验室似乎迎来了恋爱季，短短三个月，身边就有不少人遇见了心仪的对象，目前看来都发展得十分顺利。</p>
+<p>今天无意间刷到一个辩论赛的辩题，大意是：如果你的爱人意外去世，你有机会救活他，但代价是他从此不再爱你，并将和别人共度余生，你会选择救活他吗？</p>
+<p>刚看到这个问题时，我的第一反应是犹豫。他如果就此死去，我会非常伤心；但如果他活过来却爱上了别人，我的心里同样不会好受。可转念一想，这样的念头会不会太过于只顾及自己的感受了？回头看自己活过的这二十年，我拥有幸福的家庭，有相处融洽的同学，还有关系要好的朋友，这些生命中珍贵的部分其实都与爱人无关，我想别人的人生也是如此。如果在这个时候，仅仅因为“他不再爱我了”，我就轻率地放弃另一个人活下去的机会，留下他的家人和朋友在世上撕心裂肺地承受痛苦，那实在太过残忍。倘若今天需要我来决定生死的人只是一个陌生人，我根本不会犹豫；可为什么一旦换了身份，我就开始权衡和退缩了呢？</p>
+<p>生活中有很多情侣在吵架时也会产生类似的想法，觉得既然你已经不喜欢我了，或者我们已经闹翻了，那你在面对困境时我也不会伸出援手，仿佛一段感情可以就这样轻易地被彻底割裂开。遇到同样的情况，如果对方是个陌生人，他们大概率还是会出手相助，但换成吵架的恋人，反而做不到了。这样的人算是一个恶人吗？我觉得并不算，只是因为太自私了，下意识地觉得既然你对我不再有价值，也不再爱我了，那相比于看着你去爱别人，不如就这样彻底消失在我的世界里吧。所以以后如果再遇到类似的事，实在不必震惊对方怎么会如此绝情，他只是太爱自己罢了。</p>
+<p>同样的道理，我也并没有自己想象中那么高尚，没能在生命与爱情之间迅速做出选择。我试着再换一个角度去想：如果那个已经死去，但活过来后会失去记忆、不再认识我、甚至爱上别人的人，是我的妈妈呢？我想即便她永远不会再记得我，我还是会毫不犹豫地救她。这和救一个陌生人终究是有区别的，因为我的记忆还在，只是她忘记了过去，对我而言，只要她还能好好地活在这个世界上就已经足够了。而把对象换成爱人之所以会令人感到如此矛盾，是因为他曾经深爱过我，活过来却把这份爱给了别人，这种感觉像极了背叛与出轨。想到这里，这个辩题似乎可以被看作是另一种选择：你更能接受爱人背叛自己，还是接受他就此死去？</p>
+<p>如果是第一种，我能接受他死去，却不能接受他爱上别人。那么在我如此轻易地放弃他的生命时，我还算得上是真正爱他吗？如果这不算爱，那也许在某种意义上，真正死去的人其实是我，只是他在我不知道的未来里，把我重新活了过来。</p>
+<p>如果是另一种，我能接受他爱上别人，也不愿看着他死去。我为了让他活下去，亲手将他交给了另一个人。</p>
+<p>乍看之下，这个选择似乎充满了委屈与牺牲，但仔细去剖析就会发现，支撑我做出这个决定的，其实是一种对“他”这个独立个体本身的尊重。在我将他拉回人间的那一刻，我就已经把评判一段感情的标准，从“他是否属于我”转移到了“他是否完整地存在于这个世界上”。</p>
+<p>在这件事里，我并没有因为他的遗忘而抹杀自己过去的付出，因为那段相爱的经历真实地塑造过当时的我。而他重新获得生命、开始新的生活，也意味着他作为一个独立的人，拥有了继续去体验世界、去爱与被爱的权利。我之所以还能接受这个结果，是因为我已经想明白了爱情里的占有欲与成全之间的边界：如果一个人存在的意义必须绑定在对我的爱意上，那这份感情本身就显得太过狭隘了。所以在这个假设的结局里，我只是把他的生命还给了他自己，同时也把自己从“失去爱人”的执念中解脱了出来。正如《庄子》里所言：”相濡以沫，不如相忘于江湖。“</p>
+
+    </div>
+
+    <footer class="article__footer">
+      
+
+      
+      <nav class="article-nav" aria-label="上下篇">
+        <span></span>
+        
+        <a class="is-next" href="/2026/11/02/lululu-writeups/" rel="next">
+          <span>下一篇 →</span>
+          <b>lululu 题解合集：BabyRSA / Chacha20 / PWN / WEB</b>
+        </a>
+        
+      </nav>
+      
+    </footer>
+  </article>
+
+  
+  <aside class="toc-card panel" id="toc" aria-label="文章目录">
+    <p class="toc-card__title">目录</p>
+    <div class="toc-list" id="toc-list"></div>
+  </aside>
+  
+</div>
+
+
+
+
+  </div>
+
+  
+<footer class="footer">
+  <div class="footer__inner">
+    <div class="footer__bar panel panel--slim">
+      <div class="footer__stat">
+        <span class="footer__stat-icon">🕐</span>
+        <span class="footer__stat-label">现在</span>
+        <b id="footer-clock">--:--:--</b>
+      </div>
+      <span class="footer__divider" aria-hidden="true"></span>
+      <div class="footer__stat">
+        <span class="footer__stat-icon">🌱</span>
+        <span class="footer__stat-label">运行</span>
+        <b><span id="footer-days">--</span> 天</b>
+      </div>
+      
+      <span class="footer__divider" aria-hidden="true"></span>
+      <div class="footer__stat">
+        <span class="footer__stat-icon">📝</span>
+        <span class="footer__stat-label">最后更新</span>
+        <b>2026.12.18</b>
+      </div>
+      
+    </div>
+
+    <div class="footer__meta">
+      <p class="footer__copy">© 2026 Hanbaobo</p>
+      <p class="footer__powered">
+        Powered by <a href="https://hexo.io" target="_blank" rel="noopener">Hexo</a>
+        · Theme <span>pblog</span>
+        
+      </p>
+      
+      <div class="footer__badges">
+        <span class="badge">Hexo</span><span class="badge">GitHub Pages</span>
+      </div>
+      
+    </div>
+  </div>
+</footer>
+
+
+  <button class="back-to-top" id="back-to-top" type="button" aria-label="回到顶部">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <script src="/js/main.js?v=20261119-fonts" defer></script>
+<div id="pet-root">
+  <div class="pet__bubble" aria-hidden="true"></div>
+  <div class="pet__body" role="button" tabindex="0" aria-label="桌宠：点一下互动，可以拖动">
+    <button class="pet__close" type="button" aria-label="隐藏桌宠">&times;</button>
+    <div class="pet__fx" aria-hidden="true"></div>
+    <div class="pet__zzz" aria-hidden="true"><i>z</i><i>z</i><i>Z</i></div>
+    <div class="pet__breathe"><div class="pet__lean"><div class="pet__squash">
+      <img class="pet__img" width="1164" height="2055" alt="" decoding="async" draggable="false">
+      <div class="pet__face" aria-hidden="true"></div>
+    </div></div></div>
+  </div>
+  <div class="pet__shadow" aria-hidden="true"></div>
+</div>
+<button id="pet-recall" class="pet-recall" type="button" hidden aria-label="把桌宠叫回来" title="把桌宠叫回来">🍔</button><script>window.__PET_CFG__={"enable":true,"mobile":true,"imgDir":"/img/pet/","paperWidth":880,"gap":12,"mobileMax":768,"lineMs":3600,"excludePaths":[],"sleepAfter":60000,"blink":true,"blinkMin":2600,"blinkMax":6800,"progress":true,"progressAt":[25,50,75,100],"copied":true,"lateNight":true,"stayReminder":20,"firstVisit":true,"greetByType":true,"dblclickTop":true,"edgeSnap":true,"resume":true,"resumeAfter":5200,"meow":true,"dates":{"01-01":"新年快乐！今年也要常来看看我呀","02-14":"今天是情人节，送你一颗心 ♥","05-20":"520 快乐~ 今天也要开开心心","10-01":"国庆快乐！出去玩记得带伞","12-24":"平安夜，苹果别忘了吃","12-25":"圣诞快乐！我在袜子里藏了颗糖"},"sprite":{"file":"hanbaobo","ext":"webp","widths":[512,256,128],"w":1164,"h":2055,"eyes":[[280,595,437,707],[601,614,762,727]],"skin":"#ffdfd4","cat":[790,1545,980,1775]},"lines":{"poke":["干嘛呀~","别戳我啦！","嗯？找我吗？","戳一下就够了哦"],"drag":["喂喂，要带我去哪儿？","别晃啦，头晕…"],"drop":["这里视野不错！","站稳了。"],"welcome":["你好呀，我是汉堡的小跟班~","欢迎来到汉堡的博客！"],"sleepy":["有点困了…眯一会儿","呼…先打个盹"],"wake":["！我没睡！","嗯？你叫我？","刚刚在闭目养神的…"],"leave":["那我先躲起来咯，想我了就点右下角的小汉堡","拜拜~ 右下角的小汉堡随时能叫我回来"],"back":["我回来啦！","又见面了~","想我了吧？"],"progress":["读了 25%，加油~","过半啦，喝口水？","75% 了，快看完了！","看完啦，厉害！"],"copied":["代码拿走不谢~","这段我也看不懂…","复制好了，去试试吧"],"lateNight":["这么晚还不睡？早点休息呀","夜深了，眼睛也要下班了"],"longStay":["都待了 20 分钟啦，起来走两步？","坐太久啦，站起来伸个懒腰~"],"top":["带你回顶部！","嗖——回顶上去了"],"first":["第一次见？我是汉堡的小跟班，双击我能回顶哦"],"meow":["喵~","喵？","喵喵！","喵呜——"],"resume":["上次读到 {pct}% 了，点这里接着看 →","接着上次的 {pct}% 继续？点我"],"resumeGo":["好嘞，接着看~","翻回去了，继续~"],"byType":{"post":["来读文章啦？我陪你~"],"home":["随便逛逛吧~"],"archive":["翻旧账时间到~"],"page":["这页也不错~"]}}};</script><script src="/js/pet.js?v=mvtc21ou" defer></script></body>
+</html>
